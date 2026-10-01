@@ -6,7 +6,8 @@
     background:#171e2a;
 }
 .theme--dark.v-app-bar.v-toolbar.v-sheet {
-    background-color:#1F2837 !important;
+    background-color:#1f2837d9 !important;
+    backdrop-filter: blur(6.5px);
 }
 .theme--dark.v-toolbar.v-sheet {
     background-color:#171E2A;
@@ -28,10 +29,11 @@
     background-color:#1e2734;
 }
 .theme--dark.v-navigation-drawer {
-    background-color:#283446 !important;
+    background-color:#283446d9 !important;
+    backdrop-filter: blur(6.5px);
 }
 .theme--dark.v-navigation-drawer .v-list:not(.v-select-list) {
-  background-color:#1E2734 !important;
+  background: transparent !important;
 }
 .theme--dark .toolbar-logo[data-v-7e74cac4] {
     background-color: #1F2837;
